@@ -20,17 +20,18 @@ O sistema oferece um conjunto robusto de módulos para o controle completo do ci
 
 ## 📂 Estrutura de Pastas
 
+```bash
 Abaixo está a organização dos arquivos e pastas do projeto:
-├── classes/
+├── 📁 classes/
 │   ├── Estoque.php             # Lógica para movimentação e cálculo de saldo do estoque.
 │   ├── Produto.php             # Lógica para cadastro e gerenciamento de produtos.
 │   └── Venda.php               # Lógica para registro de vendas e itens de venda.
-├── config/
+├── 📁 config/
 │   └── Database.php            # Configurações de conexão com o banco de dados (PDO).
-├── public/
-│   ├── assets/
+├── 📁 public/
+│   ├── 📁 assets/
 │   │   └── style.css           # Arquivos de estilo (CSS).
-│   ├── includes/
+│   ├── 📁 includes/
 │   │   ├── footer.php          # Rodapé padrão das páginas.
 │   │   └── header.php          # Cabeçalho padrão (inclui navegação).
 │   ├── estoque_cadastrar.php   # Formulário para registrar entrada/saída de estoque.
@@ -42,6 +43,7 @@ Abaixo está a organização dos arquivos e pastas do projeto:
 │   ├── gaseagua_db.sql         # Dump do banco de dados MySQL/MariaDB.
 │   └── index.php               # Página inicial e Dashboard.
 └── README.md
+```
 
 ---
 
