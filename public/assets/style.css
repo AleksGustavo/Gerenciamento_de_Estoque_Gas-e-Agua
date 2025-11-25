@@ -1,0 +1,211 @@
+:root {
+    --cor-primaria: #007bff; /* Azul Vibrante (para botões, links de destaque) */
+    --cor-secundaria: #004080; /* Azul Marinho Escuro */
+    --cor-destaque: #007bff; 
+    --cor-fundo-principal: #f8f8f8;
+    --cor-card-fundo: #ffffff;
+    --cor-header-fundo: #004080; /* <--- NOVO: Aplica o Azul Marinho Escuro */
+    --cor-texto-escuro: #212529;
+    --cor-texto-claro: #ffffff;
+    --cor-sucesso: #28a745;
+    --cor-alerta: #ffc107;
+    --cor-erro: #dc3545;
+}
+
+body {
+    background-color: var(--cor-fundo-principal);
+    color: var(--cor-texto-escuro);
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    position: relative;
+    z-index: 1;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.03 !important;
+    z-index: -1;
+    
+    transform: translateZ(0) perspective(1px);
+    will-change: transform, opacity;
+    backface-visibility: hidden;
+
+    background: repeating-linear-gradient(
+        45deg,
+        var(--cor-destaque),
+        var(--cor-destaque) 1px,
+        transparent 1px,
+        transparent 12px
+    );
+    background-size: 24px 24px;
+    background-color: var(--cor-fundo-principal);
+}
+
+.navbar {
+    background-color: var(--cor-header-fundo) !important; /* Agora é o Azul Marinho */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+    color: var(--cor-texto-claro) !important;
+    font-weight: 600;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--cor-primaria) !important; /* Destaque com o Azul Vibrante */
+    border-bottom: 3px solid var(--cor-primaria);
+    padding-bottom: 5px;
+    transition: all 0.2s ease-in-out;
+}
+
+.navbar .dropdown-menu {
+    border-top: 4px solid var(--cor-primaria);
+    border-radius: 0.5rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.navbar .dropdown-item:hover {
+    background-color: var(--cor-fundo-principal);
+    color: var(--cor-texto-escuro) !important;
+}
+
+.container-custom {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.card {
+    background-color: var(--cor-card-fundo);
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07); 
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    transform: translateZ(0) !important;
+    backface-visibility: hidden !important; 
+    will-change: transform, box-shadow;
+}
+
+h2 {
+    color: var(--cor-secundaria);
+    font-weight: 700;
+    font-size: 1.8rem;
+    padding-left: 15px;
+    border-left: 5px solid var(--cor-primaria); 
+    margin-bottom: 30px;
+}
+
+h2 i {
+    color: var(--cor-primaria);
+    margin-right: 10px;
+}
+
+.btn-primary {
+    background-color: var(--cor-primaria) !important;
+    border-color: var(--cor-primaria) !important;
+    font-weight: 600;
+    border-radius: 0.5rem; 
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3 !important; 
+    border-color: #0056b3 !important;
+    transform: translateY(-1px);
+}
+
+.btn-warning, .btn-danger {
+    border-radius: 0.3rem;
+}
+
+.table {
+    border-radius: 0.75rem;
+    overflow: hidden;
+    border: 1px solid #dee2e6;
+    background-color: var(--cor-card-fundo);
+}
+
+.table thead th {
+    background-color: var(--cor-header-fundo); 
+    color: var(--cor-texto-claro);
+    border-color: var(--cor-header-fundo);
+    font-weight: 600;
+    padding: 1rem 0.75rem;
+    vertical-align: middle;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #fcfcfc;
+}
+
+.table tbody tr:hover {
+    background-color: #e9ecef;
+}
+
+.table-hover > tbody > tr:hover {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    will-change: background-color, transform;
+}
+
+.badge {
+    padding: 0.5em 0.7em;
+    font-size: 85%;
+    font-weight: 600;
+    border-radius: 0.5rem;
+}
+
+.table-danger {
+    --bs-table-bg: #f8d7da;
+    --bs-table-color: var(--cor-erro);
+}
+
+.table-success, .table-success td {
+    background-color: #d4edda !important;
+    color: var(--cor-sucesso);
+    font-weight: 600;
+}
+
+#total-display {
+    font-size: 1.8rem;
+    color: var(--cor-secundaria); 
+    background-color: #e6f7ff;
+    border: 2px solid var(--cor-primaria);
+    padding: 10px 15px;
+    border-radius: 0.7rem;
+    text-align: center;
+    font-weight: 800;
+    margin-top: 10px;
+}
+
+.form-control, .form-select {
+    border-radius: 0.5rem;
+}
+.navbar-brand img {
+    border-radius: 50%; 
+    
+    object-fit: cover;  
+    
+    border: 2px solid var(--cor-destaque); 
+    padding: 2px;
+    
+
+    transition: transform 0.3s ease; 
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.05);
+    border-color: var(--cor-primaria);
+}
