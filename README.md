@@ -2,6 +2,8 @@
 
 Olá! Bem-vindo ao repositório do **Sistema de Gestão de Depósito de Gás e Água (`gaseagua_db`)**.
 
+Este Sistema pertence ao **Aleksander Gustavo Assis** e ao **Marcos Firmino**
+
 Este sistema é uma aplicação web desenvolvida em **PHP** e **MySQL (MariaDB)** focada na gestão de **estoque**, **vendas** e **produtos**, ideal para depósitos de gás, água e itens relacionados.
 
 ---
@@ -14,7 +16,7 @@ O sistema oferece um conjunto robusto de módulos para o controle completo do ci
 | :--- | :--- | :--- |
 | **Cadastro de Produtos** | Permite registrar novos itens (**Gás 13kg**, **Água 20L**, etc.), definindo nome, unidade de medida, e preço de venda. | `produto_cadastrar.php`, `produto_listar.php` |
 | **Gestão de Estoque** | Controla as movimentações (**entradas** e **saídas**) do estoque. O sistema calcula automaticamente o saldo atual de cada produto. | `estoque_cadastrar.php`, `estoque_listar.php`, `Estoque.php` |
-| **Vendas e PDV** | Registra vendas de múltiplos itens de forma rápida. O **PDV (Ponto de Venda)** é a interface de venda, que calcula o total e registra a baixa automática do estoque. | `venda_cadastrar.php`, `venda_listar.php`, `Venda.php` |
+| **Vendas e PDV** | Registra vendas de múltiplos itens de forma rápida. O **PDV (Ponto de Venda)** é a interface de venda, que calcula o total e registra a baixa automática do estoque. | `venda_cadastrar.php`, `venda_listar.php` |
 
 ---
 
@@ -22,6 +24,7 @@ O sistema oferece um conjunto robusto de módulos para o controle completo do ci
 
 ```bash
 Abaixo está a organização dos arquivos e pastas do projeto:
+📁 Sistema_de_gas_e_agua
 ├── 📁 classes/
 │   ├── Estoque.php             # Lógica para movimentação e cálculo de saldo do estoque.
 │   ├── Produto.php             # Lógica para cadastro e gerenciamento de produtos.
